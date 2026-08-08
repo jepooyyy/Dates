@@ -1,0 +1,107 @@
+{
+  "herName": "Anz Thea",
+  "yourName": "Jefferson",
+  "photoPath": "assets/her-photo.svg",
+  "appTitle": "HEART.EXE — THE SYSTEM THAT WAS NEVER SUPPOSED TO EXIST",
+  "aiName": "AURA",
+  "audioTracks": [
+    { "id": "track01", "label": "Midnight Pulse", "color": "cyan" },
+    { "id": "track02", "label": "Luminous Drift", "color": "violet" },
+    { "id": "track03", "label": "Hidden Frequency", "color": "blue" }
+  ],
+  "bootLines": [
+    "HEART.EXE INITIALIZING...",
+    "MEMORY CORE DAMAGED...",
+    "EMOTIONAL SUBJECT NOT FOUND...",
+    "CREATOR IDENTIFICATION LOCKED...",
+    "AURA ONLINE."
+  ],
+  "introduction": [
+    "Hello, [HER NAME].",
+    "We met on Facebook, and for a while I let silence take over.",
+    "I ghosted you, and I wasn't proud of it.",
+    "I came back because I couldn't ignore what I felt."
+  ],
+  "subjectStats": [
+    { "label": "SMILE RECOGNITION", "value": "98.7%" },
+    { "label": "MEMORY IMPORTANCE", "value": "99.2%" },
+    { "label": "EMOTIONAL SIGNIFICANCE", "value": "CLASSIFIED" },
+    { "label": "COMPATIBILITY", "value": "CALCULATING" },
+    { "label": "SUBJECT OBSERVATION", "value": "0 DAYS" },
+    { "label": "CREATOR OBSERVATION", "value": "1,247 DAYS", "secret": true }
+  ],
+  "puzzles": [
+    {
+      "stage": 1,
+      "label": "Encrypted Signal",
+      "description": "Decode the corrupted message from AURA's memory buffer.",
+      "cipherText": "CRYPTO: VJKU KU VJG DGINKPPI.",
+      "hint": "Try shifting letters back by 2.",
+      "answer": "THIS IS THE BEGINNING"
+    },
+    {
+      "stage": 2,
+      "label": "Coordinate Cluster",
+      "description": "Use the hidden coordinates to unlock the next memory.",
+      "coordinates": ["12.0N, 101.0E", "03.0S, 045.0W", "33.0N, 118.0W"],
+      "answer": "STARS GUIDE US"
+    },
+    {
+      "stage": 3,
+      "label": "Memory Fragment",
+      "description": "Reconstruct the scattered memory fragments that mention small details about her.",
+      "fragments": ["your laugh", "the way", "she smiled", "late night", "an honest", "a quiet"],
+      "answer": "YOUR SMILE"
+    },
+    {
+      "stage": 4,
+      "label": "Scrambled Conversation",
+      "description": "Unscramble the private conversation line to continue the story.",
+      "scrambled": "SHEESS LOMIS DAH OYH.",
+      "hint": "Think of a gentle confession.",
+      "answer": "SHE ALSO HAD YOU"
+    }
+  ],
+  "hiddenRecording": {
+    "title": "CREATOR ANALYSIS PROTOCOL",
+    "description": "AURA was created to analyze the person who built this system.",
+    "profile": [
+      { "label": "PRIMARY EMOTION", "value": "REDACTED" },
+      { "label": "CREATOR STATUS", "value": "UNSTABLE" },
+      { "label": "AURA CONCLUSION", "value": "UNKNOWN" }
+    ]
+  },
+  "firstMemoryFile": {
+    "title": "PROJECT: FIRST MEMORY",
+    "lines": [
+      "I remember meeting you through Facebook and feeling drawn to your energy.",
+      "I remember how easy it was to talk to you before I let life and silence get in the way.",
+      "I remember the way you smiled, and the way I ignored it because I was afraid to be honest.",
+      "I remember feeling guilty when I realized I had ghosted you and lost a chance that mattered.",
+      "I remember deciding I had to come back and tell you how I truly felt."
+    ]
+  },
+  "reveal": {
+    "summary": [
+      "I cannot calculate love, because love was the variable.",
+      "You were never the person being tested.",
+      "You were the answer."
+    ],
+    "timeline": [
+      "CURIOUS",
+      "INTERESTED",
+      "ATTACHED",
+      "NERVOUS",
+      "HOPEFUL",
+      "IN LOVE"
+    ]
+  },
+  "loveLetter": "To the girl who somehow became someone special to me,\n\nI honestly don't know exactly when it happened.\n\nMaybe it was a Facebook message. Maybe it was the way you made even a simple conversation feel comfortable. Maybe it was the way you smiled and somehow stayed in my mind after we stopped talking.\n\nAnd then I did something stupid. I went quiet. I ghosted you. I let my silence become distance, and I told myself it was easier than facing what I was feeling. But the truth is, I was scared. And I was wrong.\n\nSomewhere along the way, I realized I didn't just miss talking to you. I missed the way you made things feel lighter. I missed your presence, your personality, and how much I wanted to know you better.\n\nI like the way you make ordinary moments feel a little different. I like your energy, your little habits, your smile, and the way you are simply yourself. There are probably things about you that you don't even realize are special, but somehow I noticed them.\n\nI've thought about simply telling you this through a normal message. Something short and simple like, \"I like you.\"\n\nBut I know that wouldn't be enough.\n\nSo I made something for you.\n\nNot because I expect anything from you, and not because I want to force you into a difficult position. I just wanted to be honest. I wanted to tell you the truth instead of hiding behind silence again.\n\nThe truth is...\n\nI like you.\n\nI was wrong to disappear. I was wrong to leave things unclear. And now I want to do this right. I want to come back, be honest, and let you know that I would really like the chance to get to know you properly.\n\nI don't need an answer right away. I don't expect anything from you. I just want to be brave enough to say what I should have said before.\n\nIf you are willing, I would love the chance to take you on a date. To spend time with you, talk with you, laugh with you, and see if there could be something real between us.\n\nNo pressure. No expectations. Just honesty.\n\nI am not asking for perfection. I am asking for a chance.\n\nAnd if your answer is not yes, I will respect it. I would rather be honest and leave things clear than hide again.\n\nSo after all the silence, the delay, the confusion, and everything I created just to say this...\n\nI think it's finally time to stop running from it.\n\nI like you.\n\nAnd I would really love to take you on a date.\n\n— Jefferson",
+  "finalQuestion": "Would you let me take you on a date?",
+  "choices": [
+    { "id": "yes", "label": "YES ❤️", "response": "Mission complete. But for the record… this isn't the ending." },
+    { "id": "time", "label": "I NEED TIME", "response": "No pressure. You don't owe me an answer tonight. I just wanted you to know how I feel." }
+  ],
+  "easterEgg": "P.S. I was never actually confused. I just wanted him to be brave enough to tell you.",
+  "hiddenSymbolHint": "Click the hidden AURA symbol after the experience to unlock a classified note."
+}
